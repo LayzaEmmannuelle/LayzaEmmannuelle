@@ -11,7 +11,7 @@
 </p>
 
 <a href="https://www.linkedin.com/in/layza-emmanuelle-costa-862b78377/">
-  <img src="https://img.shields.io/badge/LinkedIn-Layza%20Emmanuelle-C4A7E7?style=flat&logo=linkedin&logoColor=191724" alt="LinkedIn"/>
+  <code>&nbsp;୨ৎ LinkedIn · Layza Emmanuelle&nbsp;</code>
 </a>
 
 </div>
@@ -77,7 +77,7 @@ Gosto de conhecer novas ferramentas, experimentar ideias e aprender com cada pro
       <p><strong>Tecnologias:</strong> Python · YOLOv8</p>
       <p>
         <a href="https://github.com/chon-lab/chonbot-computer-vision">
-          <img src="https://img.shields.io/badge/ver%20projeto-%E2%9C%A7-C4A7E7?style=flat&logo=github&logoColor=191724&labelColor=E0DEF4" alt="Ver projeto"/>
+          <code>&nbsp;✦ ver projeto →&nbsp;</code>
         </a>
       </p>
     </td>
@@ -89,7 +89,7 @@ Gosto de conhecer novas ferramentas, experimentar ideias e aprender com cada pro
       <p><strong>Tecnologias:</strong> JavaScript · Node.js · Express · Prisma ORM</p>
       <p>
         <a href="https://github.com/FelipeCRAguiar/ProgWeb_Back">
-          <img src="https://img.shields.io/badge/ver%20projeto-%E2%9C%A7-C4A7E7?style=flat&logo=github&logoColor=191724&labelColor=E0DEF4" alt="Ver projeto"/>
+          <code>&nbsp;✦ ver projeto →&nbsp;</code>
         </a>
       </p>
     </td>
@@ -121,7 +121,7 @@ Gosto de conhecer novas ferramentas, experimentar ideias e aprender com cada pro
 *Obrigada por visitar meu perfil!* ♡
 
 <a href="https://github.com/LayzaEmmannuelle?tab=repositories">
-  <img src="https://img.shields.io/badge/meus%20projetos-%E2%99%A1-C4A7E7?style=flat&logo=github&logoColor=191724&labelColor=E0DEF4" alt="Meus projetos"/>
+  <code>&nbsp;♡ meus projetos · github&nbsp;</code>
 </a>
 
 <br/><br/>
