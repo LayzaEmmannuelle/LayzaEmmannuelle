@@ -11,7 +11,7 @@
 </p>
 
 <a href="https://www.linkedin.com/in/layza-emmanuelle-costa-862b78377/">
-  <code>&nbsp;୨ৎ LinkedIn · Layza Emmanuelle&nbsp;</code>
+  <code>&nbsp;🪻 LinkedIn · Layza Emmanuelle&nbsp;</code>
 </a>
 
 </div>
@@ -77,7 +77,7 @@ Gosto de conhecer novas ferramentas, experimentar ideias e aprender com cada pro
       <p><strong>Tecnologias:</strong> Python · YOLOv8</p>
       <p>
         <a href="https://github.com/chon-lab/chonbot-computer-vision">
-          <code>&nbsp;✦ ver projeto →&nbsp;</code>
+          <code>&nbsp;🪻 ver projeto →&nbsp;</code>
         </a>
       </p>
     </td>
@@ -89,7 +89,7 @@ Gosto de conhecer novas ferramentas, experimentar ideias e aprender com cada pro
       <p><strong>Tecnologias:</strong> JavaScript · Node.js · Express · Prisma ORM</p>
       <p>
         <a href="https://github.com/FelipeCRAguiar/ProgWeb_Back">
-          <code>&nbsp;✦ ver projeto →&nbsp;</code>
+          <code>&nbsp;🪻 ver projeto →&nbsp;</code>
         </a>
       </p>
     </td>
@@ -121,7 +121,7 @@ Gosto de conhecer novas ferramentas, experimentar ideias e aprender com cada pro
 *Obrigada por visitar meu perfil!* ♡
 
 <a href="https://github.com/LayzaEmmannuelle?tab=repositories">
-  <code>&nbsp;♡ meus projetos · github&nbsp;</code>
+  <code>&nbsp;💜 meus projetos · github&nbsp;</code>
 </a>
 
 <br/><br/>
