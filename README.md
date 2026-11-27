@@ -75,11 +75,7 @@ Gosto de conhecer novas ferramentas, experimentar ideias e aprender com cada pro
         Projeto de visão computacional aplicado à robótica, utilizando YOLOv8 para treinar um modelo capaz de detectar e identificar robôs a partir de imagens.
       </p>
       <p><strong>Tecnologias:</strong> Python · YOLOv8</p>
-      <p>
-        <a href="https://github.com/chon-lab/chonbot-computer-vision">
-          <code>&nbsp;🪻 ver projeto →&nbsp;</code>
-        </a>
-      </p>
+      <p>🪻 <a href="https://github.com/chon-lab/chonbot-computer-vision"><strong>Ver projeto</strong></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>💻 Programação Web</h3>
@@ -87,11 +83,7 @@ Gosto de conhecer novas ferramentas, experimentar ideias e aprender com cada pro
         Projeto de desenvolvimento backend com JavaScript e Node.js, utilizando Express para a construção de APIs REST e Prisma ORM para facilitar a comunicação com o banco de dados e o gerenciamento das operações de persistência.
       </p>
       <p><strong>Tecnologias:</strong> JavaScript · Node.js · Express · Prisma ORM</p>
-      <p>
-        <a href="https://github.com/FelipeCRAguiar/ProgWeb_Back">
-          <code>&nbsp;🪻 ver projeto →&nbsp;</code>
-        </a>
-      </p>
+      <p>🪻 <a href="https://github.com/FelipeCRAguiar/ProgWeb_Back"><strong>Ver projeto</strong></a></p>
     </td>
   </tr>
 </table>
@@ -103,29 +95,4 @@ Gosto de conhecer novas ferramentas, experimentar ideias e aprender com cada pro
 <div align="center">
 
 <a href="https://github.com/LayzaEmmannuelle">
-  <img height="175" src="https://github-stats-extended.vercel.app/api?username=LayzaEmmannuelle&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C4A7E7&icon_color=BB9AF7&text_color=E6EDF3&locale=pt-br" alt="Estatísticas do GitHub"/>
-</a>
-
-<a href="https://github.com/LayzaEmmannuelle">
-  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LayzaEmmannuelle&layout=compact&hide_border=true&bg_color=0D1117&title_color=C4A7E7&text_color=E6EDF3&langs_count=6" alt="Linguagens mais utilizadas"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### .✦ ݁˖ Sempre aprendendo, sempre construindo..✦ ݁˖
-
-*Obrigada por visitar meu perfil!* ♡
-
-<a href="https://github.com/LayzaEmmannuelle?tab=repositories">
-  <code>&nbsp;💜 meus projetos · github&nbsp;</code>
-</a>
-
-<br/><br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=5"/>
-
-</div>
+  <img height="175" src="
