@@ -4,17 +4,16 @@
 
 # ୨ৎ Layza Emmanuelle
 
-
 ### `Estudante de Sistemas de Informação · CEFET/RJ`
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=C4A7E7&center=true&vCenter=true&width=550&lines=Desenvolvimento+de+Software;Backend+e+Bancos+de+Dados;Python+%26+Vis%C3%A3o+Computacional;Sempre+aprendendo+algo+novo." alt="Apresentação animada"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=C4A7E7&center=true&vCenter=true&width=550&lines=Desenvolvimento+de+Software;Backend+e+Bancos+de+Dados;Python+%26+Vis%C3%A3o+Computacional;Sempre+aprendendo+algo+novo." alt="Apresentação animada"/>
 </p>
 
-
 <a href="https://www.linkedin.com/in/layza-emmanuelle-costa-862b78377/">
-  <img src="https://img.shields.io/badge/LinkedIn-Layza%20Emmanuelle-C4A7E7?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Layza%20Emmanuelle-C4A7E7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
+
 </div>
 
 ---
@@ -69,39 +68,30 @@ Gosto de conhecer novas ferramentas, experimentar ideias e aprender com cada pro
 ## ⟡ Projetos em destaque
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>🤖 Chonbot Computer Vision</h3>
-
-<p align="justify">
-Projeto de visão computacional aplicado à robótica, utilizando YOLOv8 para treinar um modelo capaz de detectar e identificar robôs a partir de imagens.
-</p>
-
-**Tecnologias:** Python · YOLOv8
-
-<a href="https://github.com/chon-lab/chonbot-computer-vision">
-  <img src="https://img.shields.io/badge/Ver%20projeto-C4A7E7?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>💻 Programação Web</h3>
-
-<p align="justify">
-Projeto de desenvolvimento backend com JavaScript e Node.js, utilizando Express para a construção de APIs REST e Prisma ORM para facilitar a comunicação com o banco de dados e o gerenciamento das operações de persistência.
-</p>
-
-**Tecnologias:** JavaScript · Node.js · Express · Prisma ORM
-
-<a href="https://github.com/FelipeCRAguiar/ProgWeb_Back">
-  <img src="https://img.shields.io/badge/Ver%20projeto-C4A7E7?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 Chonbot Computer Vision</h3>
+      <p align="justify">
+        Projeto de visão computacional aplicado à robótica, utilizando YOLOv8 para treinar um modelo capaz de detectar e identificar robôs a partir de imagens.
+      </p>
+      <p><strong>Tecnologias:</strong> Python · YOLOv8</p>
+      <p>
+        <a href="https://github.com/chon-lab/chonbot-computer-vision">🔗 Ver projeto no GitHub →</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💻 Programação Web</h3>
+      <p align="justify">
+        Projeto de desenvolvimento backend com JavaScript e Node.js, utilizando Express para a construção de APIs REST e Prisma ORM para facilitar a comunicação com o banco de dados e o gerenciamento das operações de persistência.
+      </p>
+      <p><strong>Tecnologias:</strong> JavaScript · Node.js · Express · Prisma ORM</p>
+      <p>
+        <a href="https://github.com/FelipeCRAguiar/ProgWeb_Back">🔗 Ver projeto no GitHub →</a>
+      </p>
+    </td>
+  </tr>
 </table>
+
 ---
 
 ## ⟡ Estatísticas do GitHub
@@ -127,7 +117,7 @@ Projeto de desenvolvimento backend com JavaScript e Node.js, utilizando Express 
 *Obrigada por visitar meu perfil!* ♡
 
 <a href="https://github.com/LayzaEmmannuelle?tab=repositories">
-  <img src="https://img.shields.io/badge/MEUS%20PROJETOS-8B6BBE?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MEUS%20PROJETOS-8B6BBE?style=for-the-badge&logo=github&logoColor=white" alt="Meus projetos"/>
 </a>
 
 <br/><br/>
